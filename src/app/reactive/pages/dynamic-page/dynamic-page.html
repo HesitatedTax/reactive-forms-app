@@ -11,9 +11,9 @@
                    formControlName="name"
                    />
                    @if (formUtils.isValidField(myForm,'name')) {
-            <span class="form-text text-danger"> 
-                {{formUtils.getFieldError(myForm, "name" )}}
-            </span>
+                    <span class="form-text text-danger"> 
+                      {{formUtils.getFieldError(myForm, "name" )}}
+                    </span>
             }
         </div>
     </div>
